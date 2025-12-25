@@ -1,0 +1,133 @@
+{
+  "paper_id": "acs.inorgchem.0c02861.pdf",
+  "ligands": [
+    {
+      "label_in_paper": "1",
+      "iupac_name": "N,N,N',N'-tetra(n-octyl)diglycolamide",
+      "abbreviation": "TODGA",
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCCCCCN(CCCCCCCC)C(=O)COCC(=O)N(CCCCCCCC)CCCCCCCC",
+      "notes": "Used as a control extractant."
+    },
+    {
+      "label_in_paper": "2",
+      "iupac_name": "N,N,N',N'-tetra(2-ethylhexyl)diglycolamide",
+      "abbreviation": "TEHDGA",
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCC(CC)CN(CC(CC)CCCC)C(=O)COCC(=O)N(CC(CC)CCCC)CC(CC)CCCC",
+      "notes": "Used as a control extractant."
+    },
+    {
+      "label_in_paper": "3",
+      "iupac_name": "N,N'-dimethyl-N,N'-di(n-octyl)diglycolamide",
+      "abbreviation": "DMDODGA",
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCCCCCN(C)C(=O)COCC(=O)N(C)CCCCCCCC",
+      "notes": "Used as a control extractant."
+    },
+    {
+      "label_in_paper": "4",
+      "iupac_name": "N,N'-dimethyl-N,N'-di(2-ethylhexyl)diglycolamide",
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCC(CC)CN(C)C(=O)COCC(=O)N(C)CC(CC)CCCC",
+      "notes": "Synthesized and tested in this study."
+    },
+    {
+      "label_in_paper": "5",
+      "iupac_name": "N,N'-dimethyl-N,N'-di(4-butyldecyl)diglycolamide",
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCCC(CCCC)CCCN(C)C(=O)COCC(=O)N(C)CCCC(CCCC)CCCCCC",
+      "notes": "Synthesized and tested in this study."
+    },
+    {
+      "label_in_paper": "6",
+      "iupac_name": "N,N'-dimethyl-N,N'-di(5,9-dimethyldecyl)diglycolamide",
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": "CC(C)CCCC(C)CCCCN(C)C(=O)COCC(=O)N(C)CCCCC(C)CCCC(C)C",
+      "notes": "Synthesized and tested in this study."
+    },
+    {
+      "label_in_paper": "7",
+      "iupac_name": "N,N'-diethyl-N,N'-di(n-octyl)diglycolamide",
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCCCCCN(CC)C(=O)COCC(=O)N(CC)CCCCCCCC",
+      "notes": "Synthesized and tested in this study."
+    },
+    {
+      "label_in_paper": "8",
+      "iupac_name": "N,N'-dipropyl-N,N'-di(n-octyl)diglycolamide",
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCCCCCN(CCC)C(=O)COCC(=O)N(CCC)CCCCCCCC",
+      "notes": "Synthesized and tested in this study."
+    },
+    {
+      "label_in_paper": "9",
+      "iupac_name": "N,N-dimethyl-N',N'-di(n-octyl)diglycolamide",
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": "CN(C)C(=O)COCC(=O)N(CCCCCCCC)CCCCCCCC",
+      "notes": "Synthesized and tested in this study. Unsymmetrical DGA with two methyls on one nitrogen and two octyls on the other."
+    },
+    {
+      "label_in_paper": "10",
+      "iupac_name": "N-methyl-N,N',N'-tri(n-octyl)diglycolamide",
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCCCCCN(CCCCCCCC)C(=O)COCC(=O)N(C)CCCCCCCC",
+      "notes": "Synthesized and tested in this study. Unsymmetrical DGA with one methyl and one octyl on one nitrogen, and two octyls on the other."
+    },
+    {
+      "label_in_paper": "11",
+      "iupac_name": null,
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": null,
+      "notes": "Synthesized and tested in this study. Pyrrolidine-based DGA derivative formed by radical addition of alkylthiol to N,N'-diallyl DGA. Contains pyrrolidine rings substituted with an alkylthio group."
+    },
+    {
+      "label_in_paper": "12",
+      "iupac_name": "N,N,N',N'-tetra(n-dodecyl)diglycolamide",
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCCCCCCCCCN(CCCCCCCCCCCC)C(=O)COCC(=O)N(CCCCCCCCCCCC)CCCCCCCCCCCC",
+      "notes": "Synthesized and tested in this study. Designated 'R=R'=C12' in figures."
+    },
+    {
+      "label_in_paper": "13",
+      "iupac_name": "N,N'-dioctyl-N,N'-di(3,5,5-trimethylhexyl)diglycolamide",
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCCCCCN(CCC(C)CC(C)(C)C)C(=O)COCC(=O)N(CCCCCCCC)CCC(C)CC(C)(C)C",
+      "notes": "Unsymmetrical DGA. Synthesized and tested in this study. Contains chiral centers at C3 of the 3,5,5-trimethylhexyl chains."
+    },
+    {
+      "label_in_paper": "14",
+      "iupac_name": "N,N'-di(4-butyldecyl)-N,N'-dioctyldiglycolamide",
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCCCCCN(CCCC(CCCC)CCCCCC)C(=O)COCC(=O)N(CCCCCCCC)CCCC(CCCC)CCCCCC",
+      "notes": "Unsymmetrical DGA. Synthesized and tested in this study. Contains chiral centers at the C4 position of the 4-butyldecyl chains."
+    },
+    {
+      "label_in_paper": "15",
+      "iupac_name": "N,N'-di(5,9-dimethyldecyl)-N,N'-dioctyldiglycolamide",
+      "abbreviation": null,
+      "ligand_class": "diglycolamide",
+      "smiles": "CCCCCCCCN(CCCCC(C)CCCC(C)C)C(=O)COCC(=O)N(CCCCCCCC)CCCCC(C)CCCC(C)C",
+      "notes": "Unsymmetrical DGA. Synthesized and tested in this study. Contains chiral centers at the C5 and C9 positions of the dimethyldecyl chains."
+    },
+    {
+      "label_in_paper": "Exxal 13",
+      "iupac_name": "Isotridecanol",
+      "abbreviation": null,
+      "ligand_class": "alcohol",
+      "smiles": "CC(C)CCCCCCCCCCCO",
+      "notes": "Used as a phase modifier (30 vol%) in the organic phase."
+    }
+  ]
+}
